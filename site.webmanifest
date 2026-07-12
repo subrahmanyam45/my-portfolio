@@ -1,0 +1,17 @@
+{
+  "name": "Bolla Siva Shankar Portfolio",
+  "short_name": "BSS Portfolio",
+  "description": "AI portfolio of Bolla Siva Shankar.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f8fbff",
+  "theme_color": "#101828",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+@media screen and (max-width: 1200px) {
+  #desktop-nav {
+    display: none;
+  }
+
+  #hamburger-nav {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  #profile,
+  .section-container {
+    display: block;
+  }
+
+  #profile {
+    min-height: auto;
+    padding-top: 4rem;
+  }
+
+  section {
+    width: 90%;
+    padding: 4rem 0;
+  }
+
+  .section__pic-container {
+    width: 275px;
+    height: 275px;
+    margin: 0 auto 2rem;
+  }
+
+  .about-containers {
+    flex-wrap: wrap;
+    margin-top: 1rem;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 760px) {
+  nav {
+    min-height: 76px;
+  }
+
+  .logo {
+    gap: 0.5rem;
+    font-size: 1rem;
+  }
+
+  .logo span {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+  }
+
+  .title {
+    margin-bottom: 1.75rem;
+    font-size: 2.2rem;
+  }
+
+  .section__text__p2 {
+    font-size: 1.15rem;
+  }
+
+  .btn-container,
+  .contact-info-upper-container {
+    flex-wrap: wrap;
+  }
+
+  .details-container {
+    flex-basis: 100%;
+  }
+
+  article {
+    width: 100%;
+  }
+
+  .project-title {
+    min-height: auto;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-info-upper-container {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .contact-info-container {
+    justify-content: flex-start;
+    margin: 0.45rem;
+  }
+
+  footer nav {
+    display: block;
+  }
+
+  footer .nav-links {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+}
+
+@media screen and (max-width: 430px) {
+  .logo {
+    max-width: 235px;
+  }
+
+  .section__pic-container {
+    width: 230px;
+    height: 230px;
+  }
+
+  .menu-links a {
+    min-width: 170px;
+  }
+
+  form {
+    padding: 1rem;
+  }
+}
